@@ -1,0 +1,35 @@
+body {
+    background-color: aquamarine;
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif; ;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-family: "Gill Sans", "Gill Sans MT", sans-serif;
+}
+
+div{
+    padding: 1em;
+    margin: 1em 1em;
+    border: 3px solid red;
+}
+
+img {
+    border: 2px solid red;
+    display: block;
+    margin: 0em auto; /* now all margins will work */
+}
+
+h1{
+    text-align: center;
+}
+
+#unordered-list-homepage{
+    text-align: center;
+    list-style: none;
+}
+
+.navbar{
+    display: block;
+    text-align: center;
+    list-style: none;
+}
